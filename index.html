@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Solana MEV Scanner &mdash; internal research tool</title>
+<meta name="description" content="An internal MEV research script for Solana. Not a public product.">
+<meta property="og:title" content="Solana MEV Scanner &mdash; internal research tool">
+<meta property="og:description" content="An internal MEV research script for Solana. Not a public product.">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--void:#07080a;--ink:#e9ecef;--muted:#8a919c;--accent:#9945FF}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--void);color:var(--ink);font-family:'Space Grotesk',sans-serif;min-height:100%}
+body{display:flex;align-items:center;justify-content:center;padding:6vh 6vw}
+.wrap{max-width:640px;width:100%}
+.back{display:inline-flex;align-items:center;gap:6px;color:var(--muted);text-decoration:none;font-size:.85rem;letter-spacing:.02em;margin-bottom:48px;transition:color .2s}
+.back:hover{color:var(--ink)}
+.tile{width:92px;height:92px;border:1.5px solid var(--accent);border-radius:10px;display:flex;flex-direction:column;justify-content:center;align-items:center;position:relative;margin-bottom:28px;background:linear-gradient(160deg,rgba(255,255,255,.03),transparent)}
+.tile i{position:absolute;top:6px;left:9px;font-style:normal;font-size:.62rem;color:var(--muted);font-weight:500}
+.tile b{font-family:'Archivo Black',sans-serif;font-size:2rem;color:var(--accent);line-height:1}
+.tile u{position:absolute;bottom:7px;font-size:.5rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);text-decoration:none;white-space:nowrap}
+h1{font-family:'Archivo Black',sans-serif;font-size:clamp(2rem,6vw,3.2rem);line-height:1.02;margin-bottom:14px;letter-spacing:-.01em}
+.tag{display:inline-block;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;padding:5px 12px;border-radius:99px;border:1px solid var(--accent);color:var(--accent);margin-bottom:26px}
+p.lede{font-size:1.08rem;line-height:1.65;color:#c9cdd3;margin-bottom:20px;max-width:52ch}
+.meta{border-top:1px solid #1c1f24;padding-top:22px;margin-top:26px;display:flex;flex-direction:column;gap:10px}
+.meta .row{display:flex;gap:10px;font-size:.85rem;color:var(--muted)}
+.meta .row b{color:var(--ink);font-weight:600;min-width:92px}
+a.cta{display:inline-flex;align-items:center;gap:8px;margin-top:30px;color:var(--void);background:var(--accent);padding:12px 22px;border-radius:8px;font-weight:600;font-size:.9rem;text-decoration:none;transition:opacity .2s}
+a.cta:hover{opacity:.85}
+footer{margin-top:52px;font-size:.72rem;color:#565b62}
+@media(max-width:520px){body{padding:8vh 7vw}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="https://shivee999.github.io/links/">&#8592; Back to Shive.Builds</a>
+  <div class="tile"><i>57</i><b>La</b><u>Lanthanum</u></div>
+  <h1>Solana MEV Scanner</h1>
+  <span class="tag">Internal</span>
+  <p class="lede">An internal MEV (maximal extractable value) research script for the Solana blockchain.</p>
+  <p class="lede" style="color:#b0743c;font-size:.92rem">&#9888; Not a public product &mdash; internal tooling only, no live service or waitlist.</p>
+  <div class="meta">
+    <div class="row"><b>Stage</b><span>Phase 0</span></div>
+    <div class="row"><b>Status</b><span>Internal use only</span></div>
+  </div>
+  
+  <footer>&copy; Solana MEV Scanner &mdash; part of the DreamKey Automation venture portfolio.</footer>
+</div>
+</body>
+</html>
